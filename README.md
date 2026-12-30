@@ -27,7 +27,7 @@ The database is created automatically on the first run.
 
 ## Screenshots
 ### Login
-![Login](https://claude.ai/api/dcd73082-5317-4072-b867-d7176837e0f1/files/c8300aa3-59ca-4683-8a21-ccab9186340a/preview)
+[Login](https://claude.ai/api/dcd73082-5317-4072-b867-d7176837e0f1/files/c8300aa3-59ca-4683-8a21-ccab9186340a/preview)
 ### Reservation
 ![Reservation](screenshots/reservation.png)
 ### Booking Confirmation
